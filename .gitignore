@@ -37,3 +37,4 @@ crashlytics-build.properties
 *.zip
 *.slnx
 .vsconfig
+**/LightingData.asset
