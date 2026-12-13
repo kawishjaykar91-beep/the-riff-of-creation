@@ -5,7 +5,7 @@ A 3D musical action-adventure game built in Unity for **The MFG Gambler's Jam** 
 ## About the Game
 Play as **Sutradhar**, wielding musical resonance as your weapon. Gamble with your resonance dial (**1 to 11**) and switch between **Pure (Shuddha)** and **Flattened (Vikrit)** *swar* beams in real time to shatter the phase-two dissonance barriers of the **Lords of Discord**.
 
-* **Play / Download (Windows):** [light-kawish.itch.io/the-riff-of-creation](https://light-kawish.itch.io/the-riff-of-creation)
+**[▶ Play / Download The Riff of Creation 1 on itch.io](https://light-kawish.itch.io/the-riff-of-creation)**
 * **Engine:** Unity 6 (Universal Render Pipeline)
 * **Jam:** The MFG Gambler's Jam (Hack Club)
 
